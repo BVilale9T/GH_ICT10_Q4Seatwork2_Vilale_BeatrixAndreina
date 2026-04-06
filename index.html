@@ -1,0 +1,28 @@
+<html>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" type="text/css" href="style.css">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+<script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Seatwork #2</title>
+</head>
+<body>
+    <h1>GRADE 10 CLASSMATES SYSTEM 📖</h1>
+    <h4>Add and view your classmates easily.</h4>
+    <form>
+        <label for="fname">Name</label><br>
+        <input type="text" id="name"><br>
+        <br>
+        <label for="section">Section</label><br>
+        <input type="text" id="section"><br><br>
+        <label for="favorite_subject">Favorite Subject</label><br>
+        <input type="text" id="subject"><br>
+        <br>  
+   <button type="button" py-click="addc">Add Classmate</button>
+   <button type="button" py-click="showc">Show List</button>
+    </form>
+    <h3>🖊️ Classmates List</h3>
+    <div id="output"></div>
+    <py-script src="main.py"></py-script>
+   
